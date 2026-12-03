@@ -1,0 +1,10 @@
+[
+  {
+    "id" : "ADM001",
+    "nama" : "Kepala Desa", 
+    "username" : "admin",
+    "password" : "admin123",
+    "role" : "admin",
+    "nik" : ""
+  }
+]

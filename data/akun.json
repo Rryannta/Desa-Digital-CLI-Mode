@@ -1,10 +1,24 @@
 [
-  {
-    "id" : "ADM001",
-    "nama" : "Kepala Desa", 
-    "username" : "admin",
-    "password" : "admin123",
-    "role" : "admin",
-    "nik" : ""
-  }
+    {
+        "id": "ADM001",
+        "nama": "Kepala Desa",
+        "username": "admin",
+        "password": "admin123",
+        "role": "admin",
+        "nik": "",
+        "alamat": "",
+        "no_telepon": "",
+        "status": "Aktif"
+    },
+    {
+        "id": "USR001",
+        "nama": "Raya Hadi Ananta",
+        "username": "raya",
+        "password": "raya123",
+        "role": "masyarakat",
+        "nik": "132212312313",
+        "alamat": "dandangan",
+        "no_telepon": "0834131231",
+        "status": "Aktif"
+    }
 ]

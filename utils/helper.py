@@ -2,27 +2,33 @@
 
 
 ''' fungsi untuk membuat ID secara otomatis '''
-def generate_id(data_list, id_key, prefix) :
+
+# Fungsi untuk membuat ID secara otomatis
+def generate_id(data_list, id_key, prefix):
   nomor_terbesar = 0
 
-  # memeriksa ID yang sudah ada 
+  # Memeriksa ID yang sudah ada
   for data in data_list:
     id_lama = data[id_key]
 
-    # mengambil angka dari ID
-    nomor = int(id_lama.replace(prefix, ""))
+    # Hanya memeriksa ID dengan prefix yang sesuai
+    if id_lama.startswith(prefix):
 
-    # Mencari nomor terbesar
-    if nomor > nomor_terbesar:
-      nomor_terbesar = nomor
+      # Mengambil angka setelah prefix
+      nomor = int(id_lama.replace(prefix, "", 1))
 
-  # Membuat nomor ID berikutnya
-  nomor_baru = nomor_terbesar + 1
+        # Mencari nomor terbesar
+      if nomor > nomor_terbesar:
+        nomor_terbesar = nomor
 
-  # Menggabungkan prefix dan nomor dengan 3 digiy
-  id_baru = prefix + str(nomor_baru).zfill(3)
+    # Membuat nomor ID berikutnya
+    nomor_baru = nomor_terbesar + 1
 
-  return id_baru
+    # Menggabungkan prefix dan nomor dengan 3 digit
+    id_baru = prefix + str(nomor_baru).zfill(3)
+
+    return id_baru
+
 
 
 ''' fungsi untuk mencari data '''
@@ -32,3 +38,7 @@ def find_data(data_list, key, value) :
       return data
 
   return None
+
+''' fungsi menjeda program '''
+def pause() :
+  input("\nTekan enter untuk kembali..")

@@ -1,1 +1,26 @@
-[]
+[
+    {
+        "id_surat": "SR001",
+        "id_pemohon": "USR001",
+        "jenis_surat": "Surat Keterangan Domisili",
+        "keperluan": "Persyaratan administrasi",
+        "status": "Approved",
+        "alasan_penolakan": ""
+    },
+    {
+        "id_surat": "SR002",
+        "id_pemohon": "USR002",
+        "jenis_surat": "Surat Keterangan Usaha",
+        "keperluan": "Persyaratan pengajuan usaha",
+        "status": "Approved",
+        "alasan_penolakan": ""
+    },
+    {
+        "id_surat": "SR003",
+        "id_pemohon": "USR001",
+        "jenis_surat": "Kebutuhan Sekolah",
+        "keperluan": "Persyaratan Sekolah",
+        "status": "Rejected",
+        "alasan_penolakan": "Untuk Jenjang apa?, dan alasan kurang jelas"
+    }
+]

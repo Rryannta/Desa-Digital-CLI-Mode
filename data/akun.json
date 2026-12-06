@@ -20,5 +20,27 @@
         "alamat": "dandangan",
         "no_telepon": "0834131231",
         "status": "Aktif"
+    },
+    {
+        "id": "USR002",
+        "nama": "Wiky",
+        "username": "Wikywik",
+        "password": "wiky123",
+        "role": "masyarakat",
+        "nik": "2313141214",
+        "alamat": "Kediri",
+        "no_telepon": "08241241313",
+        "status": "Aktif"
+    },
+    {
+        "id": "USR003",
+        "nama": "Aryandy",
+        "username": "batam",
+        "password": "batam123",
+        "role": "masyarakat",
+        "nik": "361313341231",
+        "alamat": "wilis",
+        "no_telepon": "0894414231",
+        "status": "Nonaktif"
     }
 ]

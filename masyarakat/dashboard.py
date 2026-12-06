@@ -1,27 +1,45 @@
-# Dashboard atau menu admin
-def masyarakat_dashboard(pengguna) :
+
+# Import fitur masyarakat
+from masyarakat.surat import create_letters, history_letters
+
+
+# Dashboard masyarakat
+def masyarakat_dashboard(pengguna):
   while True:
     print("\n========================================")
-    print("          DESACONNECT - ADMIN")
+    print("          DESACONNECT - MASYARAKAT")
     print("========================================")
-    print("Selamat datang,", pengguna["nama"])
-    print("----------------------------------------")
-    print("1. Data Masyarakat")
-    print("2. Permohonan Surat")
-    print("3. Pengaduan Masyarakat")
-    print("4. Informasi, Pengumuman & Kegiatan")
-    print("5. Logout")
+    print("1. Profil Saya")
+    print("2. Ajukan Surat")
+    print("3. Riwayat Permohonan Surat")
+    print("4. Buat Pengaduan")
+    print("5. Riwayat Pengaduan")
+    print("6. Informasi, Pengumuman & Kegiatan")
+    print("7. Logout")
 
-    pilihan = input("\nPilih Menu : ")
+    pilihan = input("\nPilih Menu: ").strip()
 
-    if pilihan == "5":
-      print("\nLogout berhasil!")
+    if pilihan == "1":
+      print("\nFitur Profil Saya belum dibuat.")
+
+    elif pilihan == "2":
+      create_letters(pengguna)
+
+    elif pilihan == "3":
+      history_letters(pengguna)
+
+    elif pilihan == "4":
+      print("\nFitur Buat Pengaduan belum dibuat.")
+
+    elif pilihan == "5":
+      print("\nFitur Riwayat Pengaduan belum dibuat.")
+
+    elif pilihan == "6":
+      print("\nFitur Informasi belum dibuat.")
+
+    elif pilihan == "7":
+      print("\nBerhasil logout!")
       break
-
-    elif pilihan in ["1", "2", "3", "4"]:
-      print("\nFitur ini belum dibuat.")
 
     else:
       print("\nPilihan tidak tersedia!")
-
-      

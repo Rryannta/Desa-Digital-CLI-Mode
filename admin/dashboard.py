@@ -1,7 +1,8 @@
 # Dashboard atau menu admin
 
 # import
-from admin.masyarakat import view_residents
+from admin.masyarakat import menu_masyarakat
+from admin.surat import menu_surat
 
 
 def admin_dashboard(pengguna) :
@@ -20,10 +21,10 @@ def admin_dashboard(pengguna) :
     pilihan = input("\nPilih Menu : ")
 
     if pilihan == "1":
-      view_residents()
+      menu_masyarakat()
 
     elif pilihan == "2":
-      print("\nFitur Permohonan Surat belum dibuat.")
+      menu_surat()
 
     elif pilihan == "3":
       print("\nFitur Pengaduan Masyarakat belum dibuat.")

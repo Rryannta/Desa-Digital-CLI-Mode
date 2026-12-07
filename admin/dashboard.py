@@ -3,6 +3,7 @@
 # import
 from admin.masyarakat import menu_masyarakat
 from admin.surat import menu_surat
+from admin.pengaduan import menu_pengaduan
 
 
 def admin_dashboard(pengguna) :
@@ -27,7 +28,7 @@ def admin_dashboard(pengguna) :
       menu_surat()
 
     elif pilihan == "3":
-      print("\nFitur Pengaduan Masyarakat belum dibuat.")
+      menu_pengaduan()
 
     elif pilihan == "4":
       print("\nFitur Informasi belum dibuat.")

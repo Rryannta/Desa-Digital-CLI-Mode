@@ -1,1 +1,20 @@
-[]
+[
+    {
+        "id_pengaduan": "PG001",
+        "id_pelapor": "USR001",
+        "kategori": "Lainnya",
+        "judul": "Internet Desa",
+        "isi": "warga seringkali mengeluh mengenai internet saat mereka sedang berjaga atau ronda",
+        "status": "In Progress",
+        "tanggapan": "baik , sedang diprosess untuk mengajukan dana , dan pemasangan wifi ke provider terdekat"
+    },
+    {
+        "id_pengaduan": "PG002",
+        "id_pelapor": "USR001",
+        "kategori": "Kebersihan",
+        "judul": "Tempat sampah",
+        "isi": "tempat sampah tidak merata",
+        "status": "Resolved",
+        "tanggapan": "Baik"
+    }
+]

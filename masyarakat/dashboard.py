@@ -1,6 +1,7 @@
 
 # Import fitur masyarakat
 from masyarakat.surat import create_letters, history_letters
+from masyarakat.pengaduan import create_complaint, history_complaint
 
 
 # Dashboard masyarakat
@@ -29,10 +30,10 @@ def masyarakat_dashboard(pengguna):
       history_letters(pengguna)
 
     elif pilihan == "4":
-      print("\nFitur Buat Pengaduan belum dibuat.")
+      create_complaint(pengguna)
 
     elif pilihan == "5":
-      print("\nFitur Riwayat Pengaduan belum dibuat.")
+      history_complaint(pengguna)
 
     elif pilihan == "6":
       print("\nFitur Informasi belum dibuat.")

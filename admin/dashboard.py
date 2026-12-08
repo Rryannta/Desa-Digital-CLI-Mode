@@ -4,6 +4,7 @@
 from admin.masyarakat import menu_masyarakat
 from admin.surat import menu_surat
 from admin.pengaduan import menu_pengaduan
+from admin.konten import menu_konten
 
 
 def admin_dashboard(pengguna) :
@@ -31,7 +32,7 @@ def admin_dashboard(pengguna) :
       menu_pengaduan()
 
     elif pilihan == "4":
-      print("\nFitur Informasi belum dibuat.")
+      menu_konten()
 
     elif pilihan == "5":
       print("\nLogout berhasil")
